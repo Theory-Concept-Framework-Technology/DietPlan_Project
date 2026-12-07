@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.git/
+.vscode/
+mlruns/
+mlflow.db
+jenkins-backup.tar.gz
+reset-admin.groovy
+

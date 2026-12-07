@@ -18,3 +18,6 @@ mlruns/
 # OS
 .DS_Store
 Thumbs.db
+# Jenkins backup and recovery files
+jenkins-backup.tar.gz
+reset-admin.groovy
