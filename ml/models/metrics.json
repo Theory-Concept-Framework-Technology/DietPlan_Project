@@ -1,0 +1,10 @@
+{
+    "model_name": "LinearRegression",
+    "target": "demo_bmr_kcal",
+    "mae": 1.0231815394945443e-13,
+    "rmse": 1.5587953840624878e-13,
+    "r2_score": 1.0,
+    "training_records": 800,
+    "testing_records": 200,
+    "dataset_type": "synthetic_demo"
+}
